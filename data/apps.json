@@ -683,6 +683,16 @@
     "icon": "🤞"
   },
   {
+    "id": "madhumltt",
+    "name": "Madhu ML TT",
+    "description": "English to Malayalam translator with Madhu ML TT ASCII converter. Translate English text to Malayalam Unicode and ASCII Madhu ML TT fonts.",
+    "url": "https://madhumltt.vercel.app/",
+    "category": "Tools",
+    "tags": ["malayalam", "translation", "converter", "fonts"],
+    "addedBy": "admin",
+    "icon": "🔤"
+  },
+  {
     "id": "solarundo",
     "name": "Solarundo.prasanthp.tech/",
     "description": "A free tool to check KSEB transformer solar capacity across Kerala with just consumer before applying for rooftop solar without any hassle finding section and transformer name.",
