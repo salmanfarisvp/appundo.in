@@ -691,5 +691,15 @@
     "tags": ["solar", "kerala", "location"],
     "addedBy": "admin",
     "icon": "☀️"
-  }
+  },
+  {
+  "id": "toolundo-app",
+  "name": "ToolUndo",
+  "description": "ToolUndo is a handy collection of web-based utilities including a built-in QR scanner designed to make everyday tasks quick and effortless right from your browser.",
+  "url": "https://tool-undo.vercel.app",
+  "category": "Tools",
+  "tags": ["tools", "utility", "qr-scanner"],
+  "addedBy": "abints47",
+  "icon": "🛠️"
+}
 ]
